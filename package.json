@@ -1,0 +1,34 @@
+{
+  "name": "my-atlex-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "atlex serve --watch",
+    "start": "atlex serve",
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@atlex/core": "latest",
+    "@atlex/orm": "latest",
+    "@atlex/auth": "latest",
+    "@atlex/queue": "latest",
+    "@atlex/mail": "latest",
+    "@atlex/cache": "latest"
+  },
+  "devDependencies": {
+    "@atlex/testing": "latest",
+    "@atlex/cli": "latest",
+    "typescript": "^5.0.0",
+    "vitest": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlex-framework/framework.git"
+  },
+  "homepage": "https://atlex.dev",
+  "bugs": {
+    "url": "https://github.com/atlex-framework/framework/issues"
+  }
+}
